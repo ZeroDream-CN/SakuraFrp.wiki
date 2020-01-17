@@ -46,7 +46,7 @@ log_max_days = 3
 api_enable = true
 
 # Api 服务器地址
-api_baseurl = http://example.com.com/frp_api/
+api_baseurl = http://example.com.com/api/
 
 # Api 密码
 api_token = SakuraFrpToken
