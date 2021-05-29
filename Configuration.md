@@ -48,6 +48,6 @@ api_enable = true
 # Api 服务器地址
 api_baseurl = http://example.com.com/api/
 
-# Api 密码
-api_token = SakuraFrpToken
+# Api 密码（节点 ID 在面板上添加的时候可以看到）
+api_token = SakuraFrpToken|节点ID
 ```
