@@ -17,7 +17,7 @@ dashboard_port = 8233
 # 管理用户名，必须是 admin
 dashboard_user = admin
 
-# 管理密码
+# 管理密码，请确保和你在面板上设置的管理密码相同
 dashboard_pwd = admin123456
 
 # HTTP 映射端口
@@ -30,6 +30,7 @@ vhost_https_port = 443
 # log_file = ./frps.log
 
 # Frp Token 特权密码
+# 请注意：此处的 token 是给 Frp 连接时进行鉴权用的，Frps 服务端请求面板 API 时使用的 TOKEN 在下方 api_token 处配置。
 token = SakuraFrpToken
 
 # UDP 穿透端口
@@ -42,12 +43,14 @@ authentication_timeout = 0
 log_level = debug
 log_max_days = 3
 
-# 是否启用 Api 功能
+# 是否启用 Api 功能，默认 true
 api_enable = true
 
-# Api 服务器地址
+# Api 服务器地址，格式为 http(s)://你的域名/api/
 api_baseurl = http://example.com.com/api/
 
-# Api 密码（节点 ID 在面板上添加的时候可以看到）
+# Api 密码
+# 此处的 API_TOKEN 需与面板的 /api/index.php 文件顶部设置的 API_TOKEN 相同，格式为：token|节点ID
+# 节点 ID 在面板上添加的时候可以看到，添加节点 ID 是为了判断用户是否有权限使用对应节点
 api_token = SakuraFrpToken|节点ID
 ```
